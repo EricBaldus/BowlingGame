@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="BowlingGameTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2022-01-11T01:51:22" hostname="DESKTOP-91SED5J" time="0.052">
+  <properties/>
+  <testcase name="scoreAllOpenFrames()" classname="BowlingGameTest" time="0.039"/>
+  <testcase name="getScoresWithStrikes()" classname="BowlingGameTest" time="0.001"/>
+  <testcase name="scoreAllSinglePin()" classname="BowlingGameTest" time="0.001"/>
+  <testcase name="scorePerfectGame()" classname="BowlingGameTest" time="0.001"/>
+  <testcase name="getScoreWithSpares()" classname="BowlingGameTest" time="0.001"/>
+  <testcase name="scoreBack2BackStrikes()" classname="BowlingGameTest" time="0.001"/>
+  <testcase name="scoreAllGutterBalls()" classname="BowlingGameTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
